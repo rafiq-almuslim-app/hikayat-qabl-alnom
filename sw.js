@@ -1,5 +1,5 @@
 const CACHE = 'hikayat-v1';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const ASSETS = ['./', './index.html', './s1a.b64', './s1b.b64', './s2a.b64', './s2b.b64', './s2c.b64', './s3a.b64', './s3b.b64'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
