@@ -1,5 +1,5 @@
-const CACHE = 'hikayat-v1';
-const ASSETS = ['./', './index.html', './s1a.b64', './s1b.b64', './s2a.b64', './s2b.b64', './s2c.b64', './s3a.b64', './s3b.b64'];
+const CACHE = 'hikayat-v2';
+const ASSETS = ['./', './index.html', './s1a.b64', './s1b.b64', './s2a.b64', './s2b.b64', './s2c.b64', './s3a.b64', './s3b.b64', './t4a.b64', './t4b.b64', './t5a.b64', './t5b.b64', './t6a.b64', './t6b.b64', './t7a.b64', './t7b.b64', './t8a.b64', './t8b.b64', './t9a.b64', './t9b.b64', './t10a.b64', './t10b.b64', './art4.b64', './art5.b64', './art6.b64', './art7.b64', './art8.b64', './art9.b64', './art10.b64'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
